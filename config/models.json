@@ -1,0 +1,14 @@
+{
+  "models": [
+    {
+      "name": "Qwen3-235B-A22B",
+      "provider": "custom",
+      "api_key": "sk-NDY1LTExODgyMzY4NDE5LTE3NzM2Mjg4MTczOTg=",
+      "api_base_url": "https://api.scnet.cn/api/llm/v1",
+      "model_id": "Qwen3-235B-A22B",
+      "temperature": 0.7,
+      "max_tokens": 2048,
+      "id": "e102bddb"
+    }
+  ]
+}
