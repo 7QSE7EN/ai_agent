@@ -296,7 +296,6 @@ def build_video_tab(config_manager: ModelConfigManager) -> gr.Tab:
             )
             preset_desc = gr.Markdown(
                 value=f"*{dict(get_preset_choices()).get('custom', '自定义')}*",
-                scale=3,
             )
 
         # ---- 子 Tab ----
